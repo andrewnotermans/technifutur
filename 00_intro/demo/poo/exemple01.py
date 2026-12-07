@@ -1,12 +1,10 @@
 class Student:
-
-    school = "Poudlard" # commun à tous
+    school = "Poudlard"  # commun à tous
 
     def __init__(self, name: str, house: str = "Griffindor"):
 
-        
         self._name = name
-        self._house = house # propre à chaque instance
+        self._house = house  # propre à chaque instance
 
         @property
         def house(self):
@@ -38,4 +36,3 @@ draco.greet()
 
 print(harry)
 print(neville.__dict__)
-
