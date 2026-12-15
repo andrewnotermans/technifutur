@@ -1,6 +1,5 @@
 import numpy as np
 
-
 grid = np.arange(1, 5).reshape(2, 2)
 print(grid)
 

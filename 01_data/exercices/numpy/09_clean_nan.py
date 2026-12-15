@@ -1,6 +1,5 @@
 import numpy as np
 
-
 data = np.array([10.0, np.nan, 20.0, np.nan, 30.0])
 
 # compter le nombre de valeur nan
